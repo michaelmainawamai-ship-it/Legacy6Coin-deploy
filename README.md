@@ -59,10 +59,30 @@ A reminder that legacy is louder than breath.
 - **Status:** Verified & Active  
 - **Etherscan (code & verification):** https://sepolia.etherscan.io/address/0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088#code
 
-### **Ethereum Mainnet — Pending**
-- **Network:** Ethereum Mainnet  
-- **Contract Address:** *To be added after mainnet deployment*  
-- **Status:** Awaiting final ritual deployment
+## Ethereum Mainnet — Deployed
+
+- Network: Ethereum Mainnet
+- Contract Name: Legacy6CoinV2Optimized
+- Contract Address: 0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088
+- Deployment Transaction:
+  0x5ec972e2f28d007d805f37c2cc819d4d2e947124284f8a7ec566b9f2429ddbba
+- Owner:
+  0x21EC335039Bca45896f75741433FF869d8a1cB8c
+- Status: Deployed
+
+Contract Explorer: [https://etherscan.io/address/0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088](https://etherscan.io/address/0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088)
+
+Token Explorer: [https://etherscan.io/token/0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088](https://etherscan.io/token/0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088)
+
+Deployment Transaction: [https://etherscan.io/tx/0x5ec972e2f28d007d805f37c2cc819d4d2e947124284f8a7ec566b9f2429ddbba](https://etherscan.io/tx/0x5ec972e2f28d007d805f37c2cc819d4d2e947124284f8a7ec566b9f2429ddbba)
+
+### Mainnet Deployment Summary
+
+- Name: Legacy6Coin
+- Symbol: L6C
+- MAX_SUPPLY: 1,000,000 L6C
+- Current Supply: 666,000 L6C
+- Owner Balance At Verification: 661,000 L6C
 
 ---
 
