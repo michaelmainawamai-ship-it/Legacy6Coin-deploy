@@ -56,6 +56,40 @@ https://github.com/michaelmainawamai-ship-it/Legacy6Coin-deploy/releases/tag/v1.
 
 ---
 
+## Legacy6Coin Mainnet Deployment
+
+Contract Name:
+Legacy6CoinV2Optimized
+
+Network:
+Ethereum Mainnet
+
+Contract Address:
+0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088
+
+Deployment Transaction:
+0x5ec972e2f28d007d805f37c2cc819d4d2e947124284f8a7ec566b9f2429ddbba
+
+Owner:
+0x21EC335039Bca45896f75741433FF869d8a1cB8c
+
+Token:
+Legacy6Coin (L6C)
+
+MAX_SUPPLY:
+1,000,000 L6C
+
+Initial Supply:
+666,000 L6C
+
+Owner Balance At Verification:
+661,000 L6C
+
+Status:
+Mainnet deployment recorded and awaiting final archival review.
+
+---
+
 ## Owner Wallet
 
 0x21EC335039Bca45896f75741433FF869d8a1cB8c
@@ -70,7 +104,7 @@ https://github.com/michaelmainawamai-ship-it/Legacy6Coin-deploy/releases/tag/v1.
 
 ## Mainnet Status
 
-No mainnet deployment recorded.
+Mainnet deployment recorded.
 
 ---
 
