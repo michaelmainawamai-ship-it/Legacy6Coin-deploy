@@ -13,6 +13,10 @@ A Symbol of Resilience for a Global Crypto Future
 ![Status](https://img.shields.io/badge/Status-Deployed%20on%20Sepolia-brightgreen.svg)
 ![Supply](https://img.shields.io/badge/Supply-666000-orange.svg)
 
+## Website
+
+Live site: https://michaelmainawamai-ship-it.github.io/Legacy6Coin-deploy/
+
 Legacy6Coin (L6C) is an ERC‑20 token forged as a covenant between bloodline, prophecy, and future generations.  
 It is a timestamp of authorship, a declaration of awakening, and a public ledger of legacy.
 
