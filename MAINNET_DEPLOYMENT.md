@@ -1,0 +1,56 @@
+# Legacy6Coin Mainnet Deployment Record
+
+**Status:** Deployed
+
+| Field | Value |
+| --- | --- |
+| Token Name | Legacy6Coin |
+| Token Symbol | L6C |
+| Contract Name | `Legacy6CoinV2Optimized` |
+| Owner Address | `0x21EC335039Bca45896f75741433FF869d8a1cB8c` |
+| Contract Address | `0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088` |
+| Deployment Transaction Hash | `0x5ec972e2f28d007d805f37c2cc819d4d2e947124284f8a7ec566b9f2429ddbba` |
+| Deployment Block | 26532063 |
+| Deployment Fee | 0.00005617 ETH |
+
+## Verified On-Chain Values
+
+| Field | Value |
+| --- | --- |
+| Name | Legacy6Coin |
+| Symbol | L6C |
+| Owner | `0x21EC335039Bca45896f75741433FF869d8a1cB8c` |
+| `MAX_SUPPLY` | 1,000,000 L6C |
+| `totalSupply` | 666,000 L6C |
+| Owner Balance | 661,000 L6C |
+
+## Initial Distribution
+
+| Allocation | Amount |
+| --- | --- |
+| Owner Wallet | 661,000 L6C |
+| Witness Allocations | 5 witness wallets received 1,000 L6C each |
+| Witness Allocation Total | 5,000 L6C |
+| Total Supply Minted | 666,000 L6C |
+
+## Verification Notes
+
+The following values were verified through the deployed contract:
+
+- `owner()`
+- `name()`
+- `symbol()`
+- `totalSupply()`
+- `balanceOf(owner)`
+- `MAX_SUPPLY`
+
+All values matched the expected deployment configuration.
+
+## Administrative Notice
+
+Immediately following deployment:
+
+- No ownership transfers were performed.
+- No additional minting was performed.
+- No witness modifications were performed.
+- No burn operations were performed.
