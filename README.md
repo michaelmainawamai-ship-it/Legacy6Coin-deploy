@@ -10,7 +10,7 @@ A Symbol of Resilience for a Global Crypto Future
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Solidity](https://img.shields.io/badge/Solidity-0.8.x-blue.svg)
-![Status](https://img.shields.io/badge/Status-Deployed%20on%20Sepolia-brightgreen.svg)
+![Status: Mainnet Deployment Recorded](https://img.shields.io/badge/Status-Mainnet%20Deployment%20Recorded-brightgreen.svg)
 ![Supply](https://img.shields.io/badge/Supply-666000-orange.svg)
 
 ## Website
@@ -63,6 +63,11 @@ A reminder that legacy is louder than breath.
 - **Status:** Verified & Active  
 - **Etherscan (code & verification):** https://sepolia.etherscan.io/address/0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088#code
 
+These historical Sepolia details conflict with the V1 creation record in
+[Deployment History](DEPLOYMENT_HISTORY.md) and its cited evidence in the
+[V2 Release Candidate Report](Legacy6Coin-Source/LEGACY6COIN-V2-RELEASE-CANDIDATE.md).
+They require independent reconciliation.
+
 ## Ethereum Mainnet — Deployed
 
 - Network: Ethereum Mainnet
@@ -72,13 +77,13 @@ A reminder that legacy is louder than breath.
   0x5ec972e2f28d007d805f37c2cc819d4d2e947124284f8a7ec566b9f2429ddbba
 - Owner:
   0x21EC335039Bca45896f75741433FF869d8a1cB8c
-- Status: Deployed
+- Status: Mainnet Deployment Recorded
 
 Contract Explorer: [https://etherscan.io/address/0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088](https://etherscan.io/address/0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088)
 
 Token Explorer: [https://etherscan.io/token/0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088](https://etherscan.io/token/0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088)
 
-Deployment Transaction: [https://etherscan.io/tx/0x5ec972e2f28d007d805f37c2cc819d4d2e947124284f8a7ec566b9f2429ddbba](https://etherscan.io/tx/0x5ec972e2f28d007d805f37c2cc819d4d2e947124284f8a7ec566b9f2429ddbba)
+Transaction Explorer: [https://etherscan.io/tx/0x5ec972e2f28d007d805f37c2cc819d4d2e947124284f8a7ec566b9f2429ddbba](https://etherscan.io/tx/0x5ec972e2f28d007d805f37c2cc819d4d2e947124284f8a7ec566b9f2429ddbba)
 
 ### Mainnet Deployment Summary
 
@@ -99,7 +104,7 @@ Deployment Transaction: [https://etherscan.io/tx/0x5ec972e2f28d007d805f37c2cc819
 - **Standard:** ERC‑20
 - **Compiler / Pragma:** pragma ^0.8.0 (contract uses Solidity 0.8.x)
 
-Notes: The deployed contract mints 660,000 L6C to the Founder (deployer) and 1,000 L6C to each of 6 witness addresses (6,000), totaling 666,000. Always use raw on-chain units (with 18 decimals) when interacting with token balances and amounts.
+Notes: The mainnet deployment record lists 661,000 L6C in the owner wallet and 1,000 L6C in each of five other witness wallets, totaling 666,000 L6C. See [MAINNET_DEPLOYMENT.md](MAINNET_DEPLOYMENT.md) for the recorded allocation. Always use raw on-chain units (with 18 decimals) when interacting with token balances and amounts.
 
 Important technical note:
 - Your contract uses `Ownable(msg.sender)` in the constructor — that is valid for OpenZeppelin v5+ where Ownable accepts an initial owner. If you use OZ v4.x, Ownable has no constructor parameter; use the matching OpenZeppelin version when compiling.

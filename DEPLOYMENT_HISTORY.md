@@ -94,11 +94,17 @@ MAX_SUPPLY:
 Initial Supply:
 666,000 L6C
 
+Current Supply (recorded):
+666,000 L6C
+
 Owner Balance At Verification:
 661,000 L6C
 
 Status:
-Mainnet deployment recorded and awaiting final archival review.
+Mainnet Deployment Recorded.
+
+Archival review:
+Awaiting final review.
 
 ---
 

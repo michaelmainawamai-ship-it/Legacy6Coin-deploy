@@ -1,6 +1,6 @@
 # Legacy6Coin Mainnet Deployment Record
 
-**Status:** Deployed
+**Status:** Mainnet Deployment Recorded
 
 | Field | Value |
 | --- | --- |
@@ -13,6 +13,12 @@
 | Deployment Block | 26532063 |
 | Deployment Fee | 0.00005617 ETH |
 
+## Explorer Links
+
+- [Contract Explorer](https://etherscan.io/address/0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088)
+- [Token Explorer](https://etherscan.io/token/0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088)
+- [Transaction Explorer](https://etherscan.io/tx/0x5ec972e2f28d007d805f37c2cc819d4d2e947124284f8a7ec566b9f2429ddbba)
+
 ## Recorded On-Chain Values
 
 | Field | Value |
@@ -21,8 +27,8 @@
 | Symbol | L6C |
 | Owner | `0x21EC335039Bca45896f75741433FF869d8a1cB8c` |
 | `MAX_SUPPLY` | 1,000,000 L6C |
-| `totalSupply` | 666,000 L6C |
-| Owner Balance | 661,000 L6C |
+| `totalSupply` (recorded current supply) | 666,000 L6C |
+| Owner Balance at Verification | 661,000 L6C |
 
 ## Initial Distribution
 
