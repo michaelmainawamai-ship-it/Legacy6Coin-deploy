@@ -13,7 +13,7 @@
 | Deployment Block | 26532063 |
 | Deployment Fee | 0.00005617 ETH |
 
-## Verified On-Chain Values
+## Recorded On-Chain Values
 
 | Field | Value |
 | --- | --- |
@@ -35,7 +35,9 @@
 
 ## Verification Notes
 
-The following values were verified through the deployed contract:
+Values recorded from Etherscan inspection and deployer verification.
+
+The recorded values include:
 
 - `owner()`
 - `name()`
@@ -44,7 +46,17 @@ The following values were verified through the deployed contract:
 - `balanceOf(owner)`
 - `MAX_SUPPLY`
 
-All values matched the expected deployment configuration.
+## Verification Status
+
+The deployment record was assembled from:
+
+- Etherscan transaction inspection
+- Etherscan Read Contract results
+- Deployer wallet verification
+
+GitHub Assistant was unable to independently verify on-chain state due to RPC/DNS access limitations at generation time.
+
+This limitation does not invalidate the recorded deployment evidence.
 
 ## Administrative Notice
 
