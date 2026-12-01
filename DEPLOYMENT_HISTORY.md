@@ -70,6 +70,9 @@ Contract Address:
 Contract Explorer:
 [View Contract on Etherscan](https://etherscan.io/address/0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088)
 
+Token Explorer:
+[View Token on Etherscan](https://etherscan.io/token/0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088)
+
 Deployment Transaction:
 0x5ec972e2f28d007d805f37c2cc819d4d2e947124284f8a7ec566b9f2429ddbba
 
