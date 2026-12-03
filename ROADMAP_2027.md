@@ -98,3 +98,13 @@ Legacy is measured by what remains useful after the noise fades.
 
 Scars that sing.
 Legacy that roars.
+
+## Project Documentation
+
+- [README](README.md)
+- [Tokenomics](TOKENOMICS.md)
+- [Utility Framework](UTILITY.md)
+- [Roadmap 2027](ROADMAP_2027.md)
+- [Liquidity Plan](LIQUIDITY_PLAN.md)
+- [Vision](VISION.md)
+- [Deployment History](DEPLOYMENT_HISTORY.md)

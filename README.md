@@ -1,3 +1,6 @@
+---
+---
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/michaelmainawamai-ship-it/Legacy6Coin-deploy/main/assets/L6C-Sigil.jpg" alt="Legacy6Coin Official Sigil" width="350">
 </p>
@@ -128,10 +131,19 @@ Important technical note:
 
 ---
 
-## Documentation
+## Project Documentation
+
+- [README](README.md)
+- [Tokenomics](TOKENOMICS.md)
+- [Utility Framework](UTILITY.md)
+- [Roadmap 2027](ROADMAP_2027.md)
+- [Liquidity Plan](LIQUIDITY_PLAN.md)
+- [Vision](VISION.md)
+- [Deployment History](DEPLOYMENT_HISTORY.md)
+
+## Additional Documentation
 
 - [Project Registry](PROJECT_REGISTRY.md)
-- [Deployment History](DEPLOYMENT_HISTORY.md)
 - [Wallet Architecture](WALLET_ARCHITECTURE.md)
 - [Recovery Plan](RECOVERY_PLAN.md)
 - [Contract Testing Log](TESTING_LOG.md)
