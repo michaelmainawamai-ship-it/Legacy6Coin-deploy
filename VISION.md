@@ -26,6 +26,23 @@
 
 Legacy6Coin aims to develop a durable, transparent project that recognizes useful contributions and preserves knowledge. The following years describe a proposed sequence, not fixed dates, guaranteed outcomes, or commitments to launch programs.
 
+## Restoration Principle
+
+Legacy6Coin seeks to recognize people whose contributions are often overlooked.
+
+This includes:
+
+- learners
+- builders
+- educators
+- peer supporters
+- community helpers
+- people rebuilding their lives
+
+The project aims to explore responsible ways of recognizing contribution, recovery, resilience, and service to others without making promises of financial return.
+
+Legacy is measured not only by what we build, but by who we help continue building.
+
 ## Year 1 — Foundation
 
 Maintain accurate deployment records, tokenomics, and project documentation. Establish accessible ways to provide feedback and identify community needs.
