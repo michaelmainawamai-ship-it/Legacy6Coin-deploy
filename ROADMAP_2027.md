@@ -73,6 +73,10 @@ At least one non-speculative utility experiment.
 - Assess liquidity requirements
 - Evaluate decentralized exchange options
 
+### Completed Milestone
+
+- Initial Uniswap v4 liquidity pilot recorded.
+
 ### Success Metric
 
 Decision document regarding Uniswap liquidity.
