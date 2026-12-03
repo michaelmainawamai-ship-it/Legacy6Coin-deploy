@@ -138,6 +138,8 @@ Important technical note:
 - [Utility Framework](UTILITY.md)
 - [Roadmap 2027](ROADMAP_2027.md)
 - [Community](COMMUNITY.md)
+- [Contributor Recognition Framework](CONTRIBUTOR_RECOGNITION.md)
+- [Founder Letter](FOUNDER_LETTER.md)
 - [Liquidity Plan](LIQUIDITY_PLAN.md)
 - [Vision](VISION.md)
 - [Deployment History](DEPLOYMENT_HISTORY.md)

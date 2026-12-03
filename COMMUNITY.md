@@ -116,3 +116,11 @@ Legacy can be built by people who survived.
 Scars that sing.
 
 Legacy that roars.
+
+---
+
+## Related Documents
+
+- [Contributor Recognition Framework](CONTRIBUTOR_RECOGNITION.md)
+- [Founder Letter](FOUNDER_LETTER.md)
+- [Vision](VISION.md)
