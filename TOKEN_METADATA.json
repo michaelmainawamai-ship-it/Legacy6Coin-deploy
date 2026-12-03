@@ -1,0 +1,8 @@
+{
+  "name": "Legacy6Coin",
+  "symbol": "L6C",
+  "chainId": 1,
+  "decimals": 18,
+  "address": "0x9C857fEeF228157F8Ee2dCD4DDdbad116F5a6088",
+  "logoURI": "/assets/l6c-logo.png"
+}

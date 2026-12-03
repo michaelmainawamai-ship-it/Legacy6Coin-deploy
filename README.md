@@ -2,7 +2,7 @@
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/michaelmainawamai-ship-it/Legacy6Coin-deploy/main/assets/L6C-Sigil.jpg" alt="Legacy6Coin Official Sigil" width="350">
+  <img src="assets/l6c-logo.png" alt="Legacy6Coin Official Flame Sigil" width="350">
 </p>
 
 <h1 align="center">Legacy6Coin (L6C)</h1>
@@ -35,11 +35,15 @@ This repository contains the complete smart contract, deployment artifacts, veri
 
 ## Official Branding
 
-Legacy6Coin uses the Legacy6Coin Flame Sigil as its official visual identity.
+The official Legacy6Coin Flame Sigil is used across documentation, website assets, wallets, and future token listings.
+
+![Official Legacy6Coin Flame Sigil](assets/l6c-logo.png)
 
 Brand resources:
 - BRANDING.md
 - IPFS_PRESERVATION_PLAN.md
+- TOKEN_BRANDING.md
+- TOKEN_METADATA.json
 
 ---
 
