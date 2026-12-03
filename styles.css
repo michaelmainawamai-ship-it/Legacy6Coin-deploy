@@ -78,6 +78,25 @@ dd { margin: 0.15rem 0 0; }
 
 a { color: #a78bfa; }
 
+.docs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 0.75rem;
+}
+
+.doc-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.doc-card:hover, .doc-card:focus-visible { border-color: var(--accent); }
+.doc-card span { color: var(--muted); font-size: 0.9rem; }
+
 ul { padding-left: 1.2rem; margin: 0; }
 
 footer {
