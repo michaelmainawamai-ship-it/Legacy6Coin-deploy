@@ -19,7 +19,7 @@ body {
 
 .hero {
   text-align: center;
-  padding: 4rem 1.25rem 2.5rem;
+  padding: 3.5rem 1.25rem 2.5rem;
 }
 
 .hero h1 {
@@ -29,7 +29,18 @@ body {
 
 .hero h1 span { color: var(--accent); }
 
-.tagline { color: var(--muted); margin: 0.75rem 0 2rem; }
+.mission {
+  max-width: 760px;
+  margin: 1.75rem auto 1.25rem;
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.mission h2 { margin-bottom: 0.75rem; }
+.mission p { margin: 0; }
+.mission p + p { margin-top: 0.75rem; }
+
+.tagline { color: var(--muted); margin: 0.75rem 0 1.5rem; }
 
 .buttons {
   display: flex;
@@ -38,7 +49,16 @@ body {
   gap: 0.75rem;
 }
 
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 1rem auto 0;
+}
+
 .btn {
+  display: inline-block;
   padding: 0.75rem 1.25rem;
   background: var(--accent);
   color: #fff;
@@ -47,10 +67,15 @@ body {
   font-weight: 600;
 }
 
+.btn-secondary {
+  background: transparent;
+  border: 1px solid var(--border);
+}
+
 .btn:hover, .btn:focus-visible { filter: brightness(1.15); }
 
 main {
-  max-width: 800px;
+  max-width: 960px;
   margin: 0 auto;
   padding: 0 1.25rem;
 }
@@ -59,11 +84,19 @@ section {
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: 12px;
-  padding: 1.5rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
   margin-bottom: 1.25rem;
 }
 
 h2 { margin-top: 0; color: var(--accent); }
+
+.status-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 0.75rem 1.5rem;
+  list-style: none;
+  padding: 0;
+}
 
 dl { margin: 0; }
 dt { color: var(--muted); font-size: 0.85rem; margin-top: 1rem; }
@@ -108,4 +141,5 @@ footer {
 
 @media (max-width: 480px) {
   .btn { width: 100%; text-align: center; }
+  .mission { padding: 1.25rem; }
 }
