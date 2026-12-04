@@ -11,7 +11,13 @@ Contract:
 
 ## Purpose
 
-Prepare L6C for wallet, explorer, token list, and DEX branding.
+Prepare L6C branding for:
+
+- Wallets
+- DEX Interfaces
+- Token Lists
+- Block Explorers
+- Future Market Data Platforms
 
 ## Logo location
 
@@ -37,15 +43,11 @@ approved source unchanged and document any separately prepared derivative.
 
 ## GitHub Pages hosting path
 
-The repository asset path is `assets/l6c-logo.png`. On the project's GitHub
-Pages site it is hosted at:
+The repository asset path is `assets/l6c-logo.png`. Hosted Logo URL:
 
 `https://michaelmainawamai-ship-it.github.io/Legacy6Coin-deploy/assets/l6c-logo.png`
 
-`TOKEN_METADATA.json` uses the requested repository-root-relative URI
-`/assets/l6c-logo.png`. When submitting metadata to an external service,
-provide a publicly reachable URL appropriate to that service; the Pages URL
-above includes the repository path.
+`TOKEN_METADATA.json` uses this public GitHub Pages URL.
 
 ## IPFS publication plan
 
