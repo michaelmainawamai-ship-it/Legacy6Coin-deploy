@@ -2,6 +2,8 @@
 
 Status: Preparation Phase
 
+Track submission progress in [Token Directory Submissions](TOKEN_DIRECTORY_SUBMISSIONS.md).
+
 Future targets:
 
 - CoinGecko
