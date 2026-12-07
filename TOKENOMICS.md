@@ -14,6 +14,7 @@ Legacy6Coin is a capped ERC-20 project focused on transparency, stewardship, doc
 | Contract | Legacy6CoinV2 |
 | Network Status | Sepolia Verified |
 | Maximum Supply | 1,000,000 L6C |
+| Current Minted Supply | 666,000 L6C |
 
 ## Maximum Supply
 
@@ -23,23 +24,30 @@ The contract enforces a hard maximum supply of:
 
 No issuance can exceed this cap.
 
-## Initial Allocation
+## Current Minted Supply and Initial Allocation
+
+The current minted supply recorded for the deployment is **666,000 L6C**.
+The deployment's initial allocation is recorded below:
 
 | Allocation | Amount |
 |---|---:|
 | Founder Allocation | 660,000 L6C |
 | Witness Allocations | 6,000 L6C |
-| Initial Minted Supply | 666,000 L6C |
+| Current Minted Supply | 666,000 L6C |
 
 ## Remaining Issuable Supply
 
 | Supply Category | Amount |
 |---|---:|
 | Maximum Supply | 1,000,000 L6C |
-| Initial Minted Supply | 666,000 L6C |
-| Remaining Capacity | 334,000 L6C |
+| Current Minted Supply | 666,000 L6C |
+| Unissued Supply Capacity | 334,000 L6C |
 
-As of Legacy6Coin Archive v1.0, the remaining 334,000 L6C has not been formally allocated.
+The difference between maximum supply and current minted supply represents
+unissued supply capacity and should not be interpreted as burned supply.
+
+As of Legacy6Coin Archive v1.0, the unissued 334,000 L6C capacity has not been
+formally allocated.
 
 No commitment currently exists regarding future use of this issuance capacity.
 

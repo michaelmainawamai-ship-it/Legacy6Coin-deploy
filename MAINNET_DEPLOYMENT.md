@@ -26,9 +26,12 @@
 | Name | Legacy6Coin |
 | Symbol | L6C |
 | Owner | `0x21EC335039Bca45896f75741433FF869d8a1cB8c` |
-| `MAX_SUPPLY` | 1,000,000 L6C |
-| `totalSupply` (recorded current supply) | 666,000 L6C |
+| Maximum Supply (`MAX_SUPPLY`) | 1,000,000 L6C |
+| Current Minted Supply (`totalSupply`, recorded) | 666,000 L6C |
 | Owner Balance at Verification | 661,000 L6C |
+
+The difference between maximum supply and current minted supply represents
+unissued supply capacity and should not be interpreted as burned supply.
 
 ## Initial Distribution
 
@@ -37,7 +40,7 @@
 | Owner Wallet | 661,000 L6C |
 | Witness Allocations | 5 witness wallets received 1,000 L6C each |
 | Witness Allocation Total | 5,000 L6C |
-| Total Supply Minted | 666,000 L6C |
+| Current Minted Supply | 666,000 L6C |
 
 ## Verification Notes
 

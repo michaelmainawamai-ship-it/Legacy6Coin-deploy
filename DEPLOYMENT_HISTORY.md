@@ -88,17 +88,17 @@ Owner Wallet Explorer:
 Token:
 Legacy6Coin (L6C)
 
-MAX_SUPPLY:
+Maximum Supply (MAX_SUPPLY):
 1,000,000 L6C
 
-Initial Supply:
-666,000 L6C
-
-Current Supply (recorded):
+Current Minted Supply:
 666,000 L6C
 
 Owner Balance At Verification:
 661,000 L6C
+
+The difference between maximum supply and current minted supply represents
+unissued supply capacity and should not be interpreted as burned supply.
 
 Status:
 Mainnet Deployment Recorded.
